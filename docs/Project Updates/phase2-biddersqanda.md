@@ -92,3 +92,8 @@ ___
 
 **Answer:** Apologies for the discrepancy in WCAG versions . Confirming that WCAG 2.2 is the target. The communities use automated tools to test for accessibility, but we will not be conducting a separate 3rd party audit. 
 ___
+
+**Question:** Will implementers for A1-2/A3-4 have access to the ArchivesSpace User Manual that is available to ArchivesSpace members?
+
+**Answer:** Yes. 
+___
